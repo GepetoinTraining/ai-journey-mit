@@ -303,7 +303,7 @@ const aiTimeline = [
 // Claude Pro: R$99/month
 // Claude Max: R$525/month
 const aiInvestment = [
-  { name: "Manus", monthly: 5245, months: [0, 1] },
+  { name: "Manus", monthly: 999, months: [0, 1] },
   { name: "ChatGPT Teams", monthly: 670, months: [2, 3, 4, 5, 6, 7, 8, 9] },
   { name: "Gemini Ultra (Early)", monthly: 619, months: [2, 3, 4] },
   { name: "Gemini Ultra", monthly: 1238, months: [5, 6, 7, 8, 9, 10, 11] },
